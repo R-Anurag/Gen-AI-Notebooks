@@ -39,17 +39,21 @@ Generative-AI-Lab
 
 ## How to Use
 
-1. Clone the repository  
-git clone https://github.com/your-username/your-repo-name.git  
+1. Clone the repository
+```bash
+git clone [https://github.com/your-username/your-repo-name.git  ](https://github.com/R-Anurag/Gen-AI-Notebooks.git)
+```
 
-2. Open notebooks  
-jupyter notebook  
+3. Open notebooks
+```bash
+jupyter notebook Generative_AI_Notebook-1.ipynb
+```
 
-3. Run cells sequentially from top to bottom
+4. Run cells sequentially from top to bottom
 
-4. Read theory sections before executing code
+5. Read theory sections before executing code
 
-5. Explore:
+6. Explore:
 - Common points of confusion  
 - Glossary section  
 - Deep dive sections  
